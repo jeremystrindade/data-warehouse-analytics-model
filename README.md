@@ -1,48 +1,38 @@
-# Data Engineering Project Template
+# Data Warehouse & Analytics Model (SQL)
 
-This repository serves as a personal template for creating structured data engineering projects.
+## Overview
+This project focuses on designing and implementing a data warehouse and analytics model using SQL, following best practices in data modeling.
 
 It includes:
-- Standard folder structure
-- README template
-- Recommended setup practices
+- Data warehouse schema design
+- Dimensional modeling (fact and dimension tables)
+- Data transformation and loading
+- Analytical query development
 
----
+## Tech Stack
+- SQL (PostgreSQL or similar)
+- Data Modeling Concepts
 
-## Project Structure
+## Architecture (Planned)
+Raw data  
+↓  
+Data transformation  
+↓  
+Data warehouse (fact and dimension tables)  
+↓  
+Analytical queries and reporting  
 
+## Status
+🚧 In Progress
 
-/src # Source code (ETL scripts, pipelines)
-/data # Raw and processed data
-/notebooks # Exploratory analysis and experiments
+## Learning Objectives
+- Understand data warehouse architecture
+- Design star schema and dimensional models
+- Write analytical SQL queries
+- Support business intelligence and reporting use cases
 
+## Learning Journey
+This project is part of my transition into Data Engineering, focusing on data modeling and analytics systems used in decision-making processes.
 
----
-
-## How to Use
-
-1. Create a new repository
-2. Copy this structure:
-   - /src
-   - /data
-   - /notebooks
-3. Add a README using the standard template
-4. Follow consistent commit messages
-
----
-
-## README Template
----
-
-## Commit Message Examples
-
-- Initialize project structure
-- Add data ingestion script
-- Implement data transformation logic
-- Add Airflow pipeline
-
----
-
-## Notes
-
-This template is used to maintain consistency, clarity, and professional structure across all projects.
+## Author
+Jeremy Trindade
